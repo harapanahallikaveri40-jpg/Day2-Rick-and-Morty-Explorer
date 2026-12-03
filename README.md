@@ -40,7 +40,7 @@ Day2-Rick-and-Morty-Explorer/
 - README.md
 
 ## Author
-Your Name
+Harapanahalli Kaveri
 
 ## Task
 Day 2 - Asynchronous Fetch Operations
