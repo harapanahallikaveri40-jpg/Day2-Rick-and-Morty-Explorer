@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">RM Explorer</div>
+        <p>Explore the Rick and Morty Universe</p>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Character Explorer</h1>
+            <p>Discover your favourite characters from Rick and Morty.</p>
+        </section>
+
+        <section class="filters">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search characters..."
+            >
+
+            <select id="statusFilter">
+                <option value="">All Status</option>
+                <option value="alive">Alive</option>
+                <option value="dead">Dead</option>
+                <option value="unknown">Unknown</option>
+            </select>
+
+            <button id="searchButton">Search</button>
+        </section>
+
+        <p id="resultCount"></p>
+
+        <div id="loading" class="loading">
+            Loading characters...
+        </div>
+
+        <div id="error" class="error"></div>
+
+        <section id="characterContainer" class="character-grid">
+        </section>
+
+        <div class="load-more-container">
+            <button id="loadMoreButton">Load More</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Day 2 Task | Built using HTML, CSS and Vanilla JavaScript</p>
+        <p>Data provided by Rick and Morty API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
